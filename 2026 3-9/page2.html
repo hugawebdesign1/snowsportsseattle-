@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header{
+            background-color: rgb(0, 0, 0);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav{
+            background-color: #333;
+            padding: 10px;  
+        }
+
+        /* FLEXBOX */
+        .flexbox{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .flex-child{
+            flex: 1;
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        footer{
+            background-color: #ddd;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header></header>
+
+<nav></nav>
+
+<div class="flexbox">
+    <div class="flex-child">
+        <h2>Jack Russell Terrier</h2>
+        <p>The Jack Russell Terrier originated in England in the early 1800s. 
+        They were bred for fox hunting and known for their speed and bravery.</p>
+        <img src="">
+    </div>
+
+    <div class="flex-child">
+        <h2>Header</h2>
+        <p>Text</p>
+        <img src="">
+    </div>
+
+    <div class="flex-child">
+        <h2>Fun Fact</h2>
+        <p>Both breeds appear in old stories and folklore.  
+        Jack Russells in hunting tales, and Norwegian Forest Cats in Vikings.</p>
+        <img src="">
+    </div>
+</div>
+
+<footer>
+    Animal Breeds
+</footer>
+
+</body>
+<html>
+<head>
+<style>
+* {
+  box-sizing: border-box;
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-item {
+  background-color: #f1f1f1;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  width: 100%;
+}
+
+/* On screens that are 600px wide or less, make the columns stack on top of each other instead of next to each other */
+@media (max-width: 600px) {
+  .flex-container {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+<body>
+
+<h1>Breeds</h1>
+
+<p>text</p>
+<p><strong>size effect.</strong></p>
+
+<div class="flex-container">
+  <div class="flex-item">1</div>
+  <div class="flex-item">2</div>
+  <div class="flex-item">3</div>  
+</div>
+
+</body>
+</html>
+</html>
